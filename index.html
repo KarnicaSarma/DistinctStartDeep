@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DISTINCT — STARTS DEEP</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500&family=Unbounded:wght@800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body class="is-intro">
+    <main class="stage" aria-label="Distinct Starts Deep Showcase">
+      <!-- Left and right navy-blue interface halves that slide in during entrance -->
+      <div class="interface-half interface-half--left" aria-hidden="true"></div>
+      <div class="interface-half interface-half--right" aria-hidden="true"></div>
+
+      <!-- Top & bottom overlapping display typography -->
+      <h1 class="hero-title hero-title--top">DISTINCT</h1>
+      <p class="hero-title hero-title--bottom" aria-hidden="false">STARTS DEEP</p>
+
+      <!-- Side captions -->
+      <p class="side-caption side-caption--left">Beyond the surface</p>
+      <p class="side-caption side-caption--right">In-depth branding</p>
+
+      <!-- Central fixed-size vertical rectangular photograph container -->
+      <div class="photo-frame" id="photoFrame">
+        <div class="photo-layer photo-layer--base">
+          <img
+            id="baseImage"
+            class="photo-img"
+            src="/images/nurse.webp"
+            alt="Showcase photograph"
+            decoding="sync"
+          />
+        </div>
+        <div class="photo-layer photo-layer--incoming" id="incomingLayer" aria-hidden="true">
+          <img
+            id="incomingImage"
+            class="photo-img"
+            src="/images/nurse.webp"
+            alt=""
+            decoding="sync"
+          />
+        </div>
+      </div>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
